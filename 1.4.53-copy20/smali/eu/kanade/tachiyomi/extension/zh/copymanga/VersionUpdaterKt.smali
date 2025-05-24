@@ -213,7 +213,7 @@
     .line 19
     sput-boolean v1, Leu/kanade/tachiyomi/extension/zh/copymanga/VersionUpdaterKt;->isVersionUpdated:Z
 
-    const-string v1, "2.1.4"
+    const-string v1, "2.3.0"
 
     .line 20
     invoke-static {p1, v1}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z

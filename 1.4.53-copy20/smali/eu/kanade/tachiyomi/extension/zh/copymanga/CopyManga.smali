@@ -318,7 +318,7 @@
 
     const-string v3, "appVersion"
 
-    const-string v4, "2.1.4"
+    const-string v4, "2.3.0"
 
     .line 74
     invoke-interface {v1, v3, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -340,7 +340,7 @@
 
     const-string v4, "platform"
 
-    const-string v5, "3"
+    const-string v5, "1"
 
     .line 76
     invoke-virtual {v2, v4, v5}, Lokhttp3/Headers$Builder;->add(Ljava/lang/String;Ljava/lang/String;)Lokhttp3/Headers$Builder;
@@ -1172,7 +1172,7 @@
 .method public getBaseUrl()Ljava/lang/String;
     .locals 1
 
-    const-string v0, "https://www.mangacopy.com/"
+    const-string v0, "https://www.copy20.com"
 
     return-object v0
 .end method
@@ -1187,7 +1187,7 @@
     .line 233
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "https://www.mangacopy.com/"
+    const-string v1, "https://www.copy20.com"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1275,7 +1275,7 @@
     .line 185
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "https://www.mangacopy.com/"
+    const-string v1, "https://www.copy20.com"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -2417,7 +2417,7 @@
 
     const-string p2, "platform"
 
-    const-string v1, "3"
+    const-string v1, "1"
 
     .line 166
     invoke-virtual {p1, p2, v1}, Lokhttp3/HttpUrl$Builder;->addQueryParameter(Ljava/lang/String;Ljava/lang/String;)Lokhttp3/HttpUrl$Builder;

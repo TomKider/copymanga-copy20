@@ -54,19 +54,19 @@
 
 .field public static final APP_VERSION_PREF:Ljava/lang/String; = "appVersion"
 
-.field public static final BASE_URL:Ljava/lang/String; = "https://www.mangacopy.com/"
+.field public static final BASE_URL:Ljava/lang/String; = "https://www.copy20.com"
 
 .field public static final BLOCKED:Ljava/lang/String; = "\u52a0\u8f7d\u5931\u8d25\uff0c\u5982\u679c\u91cd\u8bd5\u65e0\u6548\u8bf7\u5728 GitHub \u4e0a\u53cd\u9988"
 
 .field public static final CHAPTER_COMMENTS_PREF:Ljava/lang/String; = "chapterComments"
 
-.field public static final DEFAULT_APP_VERSION:Ljava/lang/String; = "2.1.4"
+.field public static final DEFAULT_APP_VERSION:Ljava/lang/String; = "2.3.0"
 
 .field public static final DEFAULT_RESOLUTION:Ljava/lang/String; = "800"
 
 .field public static final DOMAIN_PREF:Ljava/lang/String; = "domain"
 
-.field public static final GITHUB_URL:Ljava/lang/String; = "https://github.com/stevenyomi/copymanga"
+.field public static final GITHUB_URL:Ljava/lang/String; = "https://github.com/LittleSurvival/copymanga-copy20"
 
 .field public static final HIDE_DEFAULT_CHAPTER_GROUP_PREF:Ljava/lang/String; = "hideDefaultChapterGroup"
 
